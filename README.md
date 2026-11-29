@@ -1,32 +1,34 @@
 # Programming-Ability-Project
 
-2026/11/28 Friday
+2026/11/30 Sunday 
 
 # special note
-damn I think this one is so important, I gotta start learning it as soon as possible.
 linux (OS) 
-So this is basically the second day that I started learning linux.
-And I'm learning git rn, still thinking of the way to perform the progress that I made. Gonna do it tmr.
+Did a bunch of reports and assignments today.
+like 5 or 6 I think.
 
 # note
-Software testing:
-I learned something called PMD, it's a static code analysis tool that examines the source code.
-Try to find the similar way to use on python or C.
-
 ***means completed
 **means almost
 *means a little
 
-# machining learning
-
 # python
-1-13
-14-20  
-21-24
-25
-26-27
-28-29 11/23
-30-34 11/24
+* 1-13
+* 14-20  
+* 21-24
+* 25
+* 26-27
+* 28-29 11/23 1
+* 30-34 11/24 2
+* 35-38 11/25 3
+* It's Thursday 4
+* linux 5
+* 38-40 11/28 6 linux
+* 42 11/29
+
+* graph / hash table
+* python
+* Linux course
 
 
 # Quest Manager *** *

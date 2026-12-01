@@ -25,6 +25,7 @@ like 5 or 6 I think.
 * linux 5
 * 38-40 11/28 6 linux
 * 42 11/29
+* 43-44 11/30
 
 * graph / hash table
 * python

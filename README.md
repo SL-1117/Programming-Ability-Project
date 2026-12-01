@@ -1,11 +1,9 @@
 # Programming-Ability-Project
 
-2026/11/30 Sunday 
+2026/12/1 Tuesday 
 
 # special note
 linux (OS) 
-Did a bunch of reports and assignments today.
-like 5 or 6 I think.
 
 # note
 ***means completed
@@ -26,6 +24,8 @@ like 5 or 6 I think.
 * 38-40 11/28 6 linux
 * 42 11/29
 * 43-44 11/30
+* 57-58 12/1
+* 41,45 left it
 
 * graph / hash table
 * python

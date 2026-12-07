@@ -20,12 +20,16 @@ MCU second exam
 * 28-29 11/23 1
 * 30-34 11/24 2
 * 35-38 11/25 3
-* It's Thursday 4
+* Full of classes 4
 * linux 5
 * 38-40 11/28 6 linux
-* 42 11/29
-* 43-44 11/30
-* 57-58 12/1
+* 42 11/29 7
+* 43-44 11/30 8
+* 57-58 12/1 9
+* mcu exam 12/2 10
+* Full of classes 11
+* camping 12/4-12/6 14
+* writing files is kinda out of league for me, linux and python 59 12/7 15
 
 * 41,45 left
 

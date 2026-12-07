@@ -1,11 +1,12 @@
 # Programming-Ability-Project
 
-2026/12/1 Tuesday 
+2026/12/2 Wednesday 
 
-# special note
-linux (OS) 
+# linux (OS)
 
 # note
+MCU second exam
+
 ***means completed
 **means almost
 *means a little
@@ -25,7 +26,8 @@ linux (OS)
 * 42 11/29
 * 43-44 11/30
 * 57-58 12/1
-* 41,45 left it
+
+* 41,45 left
 
 * graph / hash table
 * python

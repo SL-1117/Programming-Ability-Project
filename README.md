@@ -30,6 +30,7 @@ MCU second exam
 * Full of classes 11
 * camping 12/4-12/6 14
 * writing files is kinda out of league for me, linux and python 59 12/7 15
+* 46- 12/8
 
 * 41,45 left
 

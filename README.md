@@ -1,22 +1,30 @@
 # Programming-Ability-Project
 
-2026/12/18 Friday 
+2026/12/26 Saturday
 
-# special note
-I can finally catch a little breath tdy
-I just finished a bunch of final exams and final reports
-Btw I wasn't slacking off
-just juggling the schoolwork
-But I still got more next week so I'm gonna tough it through
-
-# linux (OS)
+# TMR 
+* Deal with the virtual environment in terminal
+* Finish the last data sturctures in python and then think about when to learn others in python
+* Review(understand and use it) the last C and save it somewhere
+* Make the README looking better
 
 # note
-MCU second exam
+Finally pulled through this semester
+I got a bunch of things to do this winter break
+And I've already planned all of it
+It's 1:39 rn so I'mma sleep, I'll write the my goal for this winter break tmr
 
-***means completed
-**means almost
-*means a little
+# linux (OS)
+* deployed the virtual environment of linux
+* VMware is a software that emulate the whole computer and u can use the OS that u want
+* Wezterm is a terminal emulator which is similar to Windows terminal, Ubuntu terminal, and Command prompt
+* but with more advanced features for devs and system administrators
+
+# WhisperX project
+I have a general idea about what I'mma do over my pj
+1. Understand every part of the workflow (including the code) first
+2. Optimize them (the workflow and all the codes)
+3. Make it a perfect pj
 
 # python
 * 1-13
@@ -39,13 +47,16 @@ MCU second exam
 * writing files is kinda out of league for me, linux and python 59 12/7 15
 * 46 12/8
 * 47 12/18
+* 48-50 12/26 Linux VM environment configuration
 
 * 41,45 left
 
 * graph / hash table
 * python
-* Linux course
 
+# CPE 
+* Python
+* C
 
 # Quest Manager *** *
 Linked list

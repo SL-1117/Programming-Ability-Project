@@ -1,6 +1,13 @@
 # Programming-Ability-Project
 
-2026/12/2 Wednesday 
+2026/12/18 Friday 
+
+# special note
+I can finally catch a little breath tdy
+I just finished a bunch of final exams and final reports
+Btw I wasn't slacking off
+just juggling the schoolwork
+But I still got more next week so I'm gonna tough it through
 
 # linux (OS)
 
@@ -30,7 +37,8 @@ MCU second exam
 * Full of classes 11
 * camping 12/4-12/6 14
 * writing files is kinda out of league for me, linux and python 59 12/7 15
-* 46- 12/8
+* 46 12/8
+* 47 12/18
 
 * 41,45 left
 

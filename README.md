@@ -1,12 +1,13 @@
 # Programming-Ability-Project
 
-2026/12/26 Saturday
+2026/12/27 Sunday
 
-# TMR 
-* Deal with the virtual environment in terminal
-* Finish the last data sturctures in python and then think about when to learn others in python
-* Review(understand and use it) the last C and save it somewhere
-* Make the README looking better
+# TMR
+* [] Review(understand and use it) the last C and save it somewhere
+* [] Make the README look better
+* [] Finish the last data sturctures in python and then think about when to learn others in python (graph / hash table)
+* [] python 41,45 left
+* [] ML final report
 
 # note
 Finally pulled through this semester
@@ -48,40 +49,33 @@ I have a general idea about what I'mma do over my pj
 * 46 12/8
 * 47 12/18
 * 48-50 12/26 Linux VM environment configuration
+* 51-52 12/27
 
-* 41,45 left
-
-* graph / hash table
-* python
 
 # CPE 
 * Python
 * C
 
+
 # Quest Manager *** *
 Linked list
 Accept, complete, remove quests
-
 
 # Skill Manager *** *
 Tree
 Prerequisites and unlocking
 
-
 # World Manager
 Graph
 Rooms, exits, pathfinding
-
 
 # Combat Manager *** *
 Heap + Queue
 Initiative and pending actions
 
-
 # Item Database
 Hash table
 Find items by ID
-
 
 # Battle History *** *
 Stack
@@ -90,32 +84,6 @@ Undo previous actions
 # Heap & Priority_queue *** *
 Queue / Circular queue
 Line up in a convenience store
-
-# The roadmap of Data Structure(but dis is not for today tho.)
-```c
-                           DATA STRUCTURES
-                                  │
-          ┌───────────────────────┼────────────────────────┐
-          │                       │                        │
-          ▼                       ▼                        ▼
-       LINEAR                HIERARCHICAL              NETWORK
-          │                       │                        │
-    ┌─────┼─────┐           ┌─────┼─────┐                  │
-    │     │     │           │     │     │                  │
-    ▼     ▼     ▼           ▼     ▼     ▼                  ▼
-  Array  List  Stack       Tree   Heap  Trie              Graph
-    │     │     │
-    │     │     └── Queue
-    │     │          │
-    │     │          ├── Circular Queue
-    │     │          └── Priority Queue
-    │     │
-    │     ├── Singly Linked List
-    │     ├── Doubly Linked List
-    │     └── Circular Linked List
-    │
-    └── Dynamic Array
-```
 
 
 # Main
